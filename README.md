@@ -19,7 +19,7 @@
 
 - I am a PhD student in **Computational Science and Engineering** and a Research Assistant in **Mathematics Engineering** at **Istanbul Technical University (ITU)**. 
 
-- **Research Interests:** Machine Learning · Deep Learning · Computer Vision · Image Processing · Computational Science · Numerical Optimization
+- **Research Interests:** Machine Learning · Deep Learning · Computer Vision · Image Processing · Computational Science 
 
 ---
 
