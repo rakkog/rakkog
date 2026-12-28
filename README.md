@@ -40,9 +40,9 @@
 <table>
   <tr>
     <td>
-      <strong>BOOST-SPF: A differential operator-based boosting method for salt-and-pepper noise filters</strong><br/>
+      <strong>BOOST-SPF: A Differential Operator-Based Boosting Method for Salt-and-Pepper Noise Filters</strong><br/>
       <em>Gokceana Karadag, Burcu Tunga, Ahmet Kiris</em><br/>
-      <strong>Signal Processing: Image Communication</strong>, Elsevier — Vol. 151, Article 117818 (2027)<br/><br/>
+      <strong>Signal Processing: Image Communication</strong>, Vol. 151, Article 117818 (2027)<br/><br/>
       <a href="https://doi.org/10.1016/j.image.2026.117818">
         <img src="https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-blue?style=flat-square" alt="DOI"/>
       </a>
@@ -73,14 +73,14 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Boost-SPF](https://github.com/rakkog/Boost-SPF)** | Official implementation of the differential operator-based boosting framework for salt-and-pepper noise filters, evaluated across 12STI, BSD68, McMaster, and MedPix datasets. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
+| **[Boost-SPF](https://github.com/rakkog/Boost-SPF)** | Official implementation of the Boost-SPF framework for salt-and-pepper noise filters. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
 
 ---
 
 ### Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,r,git,latex&perline=8" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,matlab,git,latex&perline=8" alt="Tech Stack" />
 </p>
 
 <p align="center">
