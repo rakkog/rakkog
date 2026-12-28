@@ -5,7 +5,7 @@
 
 <!-- TYPING SUBTITLE -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=3949AB&center=true&vCenter=true&width=720&lines=Computational+Science+%26+Engineering+%40+ITU;Image+Restoration+%26+Mathematical+Denoising;Deep+Learning+%7C+Computer+Vision+%7C+Numerical+Optimization;Research+Assistant+in+Mathematics+Engineering" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=3949AB&center=true&vCenter=true&width=720&lines=Computational+Science+%26+Engineering+%40+ITU;Image+Processing+%26+Computer+Vision;Deep+Learning+%7C+Machine+Learning+%7C+Numerical+Optimization;Research+Assistant+in+Mathematics+Engineering" alt="Typing SVG" />
 </p>
 
 <!-- SOCIAL & ACADEMIC LINKS -->
