@@ -10,18 +10,7 @@
 
 <!-- SOCIAL & ACADEMIC LINKS -->
 <p align="center">
-  <a href="https://linkedin.com/in/rakkog" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://orcid.org/0009-0000-4595-4201" target="_blank">
-    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
-  </a>
-  <a href="https://scholar.google.com/citations?user=hPDKD48AAAAJ" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="Google Scholar" />
-  </a>
-  <a href="https://github.com/rakkog" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://linkedin.com/in/rakkog" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a><a href="https://orcid.org/0009-0000-4595-4201" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a><a href="https://scholar.google.com/citations?user=hPDKD48AAAAJ" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="Google Scholar" /></a><a href="https://github.com/rakkog" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
@@ -43,12 +32,7 @@
       <strong>BOOST-SPF: A Differential Operator-Based Boosting Method for Salt-and-Pepper Noise Filters</strong><br/>
       <em>Gokceana Karadag, Burcu Tunga, Ahmet Kiris</em><br/>
       <strong>Signal Processing: Image Communication</strong>, Vol. 151, Article 117818 (2027)<br/><br/>
-      <a href="https://doi.org/10.1016/j.image.2026.117818">
-        <img src="https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-blue?style=flat-square" alt="DOI"/>
-      </a>
-      <a href="https://github.com/rakkog/Boost-SPF">
-        <img src="https://img.shields.io/badge/Code-Boost--SPF-181717?style=flat-square&logo=github" alt="Code"/>
-      </a>
+      <a href="https://doi.org/10.1016/j.image.2026.117818"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-blue?style=flat-square" alt="DOI"/></a><a href="https://github.com/rakkog/Boost-SPF"><img src="https://img.shields.io/badge/Code-Boost--SPF-181717?style=flat-square&logo=github" alt="Code"/></a>
     </td>
   </tr>
 </table>
@@ -60,9 +44,7 @@
       <strong>I-HDF: Iterative Hybrid Differential Filtering for Salt-and-Pepper Noise Removal</strong><br/>
       <em>Gokceana Karadag, Burcu Tunga, Ahmet Kiris</em><br/>
       <strong>34th European Signal Processing Conference (EUSIPCO 2026)</strong>, EURASIP (2026)<br/><br/>
-      <a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000651.pdf">
-        <img src="https://img.shields.io/badge/PDF-EURASIP_Proceedings-B31B1B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF"/>
-      </a>
+      <a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000651.pdf"><img src="https://img.shields.io/badge/PDF-EURASIP_Proceedings-B31B1B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF"/></a>
     </td>
   </tr>
 </table>
@@ -84,10 +66,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /><img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" /><img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" />
 </p>
 
 <!-- FOOTER -->
