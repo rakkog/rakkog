@@ -39,7 +39,7 @@
     </td>
     <td>
       <strong>BOOST-SPF: A Differential Operator-Based Boosting Method for Salt-and-Pepper Noise Filters</strong><br/>
-      <em>Gokceana Karadag, Burcu Tunga, Ahmet Kiris</em><br/>
+      <em>**Gokceana Karadag**, Burcu Tunga, Ahmet Kiris</em><br/>
       <sub><strong>Signal Processing: Image Communication</strong>, Vol. 151, Article 117818</sub><br/><br/>
       <a href="https://doi.org/10.1016/j.image.2026.117818"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-1E3A8A?style=flat-square" alt="DOI"/></a>&nbsp;&nbsp;<a href="https://github.com/rakkog/Boost-SPF"><img src="https://img.shields.io/badge/Code-Boost--SPF-181717?style=flat-square&logo=github" alt="Code"/></a>
     </td>
@@ -53,7 +53,7 @@
     </td>
     <td>
       <strong>I-HDF: Iterative Hybrid Differential Filtering for Salt-and-Pepper Noise Removal</strong><br/>
-      <em>Gokceana Karadag, Burcu Tunga, Ahmet Kiris</em><br/>
+      <em>**Gokceana Karadag**, Burcu Tunga, Ahmet Kiris</em><br/>
       <sub><strong>34th European Signal Processing Conference (EUSIPCO 2026)</strong>, EURASIP</sub><br/><br/>
       <a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000651.pdf"><img src="https://img.shields.io/badge/PDF-EURASIP_Proceedings-B31B1B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF"/></a>
     </td>
