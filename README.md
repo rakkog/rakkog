@@ -28,15 +28,13 @@
 
 ### About Me
 
-I am a PhD student in **Computational Science and Engineering** and a Research Assistant in **Mathematics Engineering** at **Istanbul Technical University (ITU)**. My research interests lie at the intersection of **machine learning, deep learning, computer vision, image processing, and computational science**, with a primary focus on image restoration and denoising.
+- I am a PhD student in **Computational Science and Engineering** and a Research Assistant in **Mathematics Engineering** at **Istanbul Technical University (ITU)**. 
 
-- **Research Interests:** Image Denoising & Restoration · All-in-One Restoration Models · Rician-Rayleigh Noise Removal · Differential Operators · Numerical Optimization
-- **Current Work:** Developing adaptive mathematical filters and lightweight multi-task deep learning architectures for image restoration
-- **Education:** M.Sc. in Computational Science and Engineering — *Istanbul Technical University*
+- **Research Interests:** Machine Learning · Deep Learning · Computer Vision · Image Processing · Computational Science · Numerical Optimization
 
 ---
 
-### Selected Publications
+### Publications
 
 #### Journal Articles
 <table>
@@ -90,15 +88,6 @@ I am a PhD student in **Computational Science and Engineering** and a Research A
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" />
-</p>
-
----
-
-### GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rakkog&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=79C0FF&icon_color=79C0FF&text_color=C9D1D9" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakkog&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" alt="Top Languages" height="165"/>
 </p>
 
 <!-- FOOTER -->
