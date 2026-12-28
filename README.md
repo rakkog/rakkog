@@ -3,7 +3,7 @@
 # Gokceana Karadag
 
 **PhD Student in Computational Science and Engineering & Research Assistant in Mathematics Engineering**  
-Istanbul Technical University (İTÜ) • Istanbul, Turkey
+Istanbul Technical University 
 
 <p>
   <a href="https://linkedin.com/in/rakkog" target="_blank">
