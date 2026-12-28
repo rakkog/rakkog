@@ -10,7 +10,7 @@
 
 <!-- SOCIAL & ACADEMIC LINKS -->
 <p align="center">
-  <a href="https://linkedin.com/in/rakkog" target="_blank">
+  <a href="https://linkedin.com/in/rakkog" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://orcid.org/0009-0000-4595-4201" target="_blank">
