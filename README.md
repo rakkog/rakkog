@@ -18,7 +18,7 @@
 <!-- ABOUT ME -->
 ## About Me
 
-> I am a PhD student in **Computational Science and Engineering** and a Research Assistant in **Mathematics Engineering** at **Istanbul Technical University (ITU)**.
+> I am a PhD student in Computational Science and Engineering and a Research Assistant in Mathematics Engineering at Istanbul Technical University (ITU).
 
 <p align="center">
   <img src="https://img.shields.io/badge/Machine_Learning-1E3A8A?style=flat-square" alt="Machine Learning"/>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Deep_Learning-1D4ED8?style=flat-square" alt="Deep Learning"/>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Computer_Vision-2563EB?style=flat-square" alt="Computer Vision"/>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Image_Processing-3B82F6?style=flat-square" alt="Image Processing"/>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Computational_Science-0F172A?style=flat-square" alt="Computational Science"/>
