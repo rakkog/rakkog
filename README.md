@@ -57,8 +57,8 @@
 <table>
   <tr>
     <td>
-      <strong>EUSIPCO 2026 Conference Paper</strong><br/>
-      <em>Gokceana Karadag et al.</em><br/>
+      <strong>I-HDF: Iterative Hybrid Differential Filtering for Salt-and-Pepper Noise Removal</strong><br/>
+      <em>Gokceana Karadag, Burcu Tunga, Ahmet Kiris</em><br/>
       <strong>34th European Signal Processing Conference (EUSIPCO 2026)</strong>, EURASIP (2026)<br/><br/>
       <a href="https://eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000651.pdf">
         <img src="https://img.shields.io/badge/PDF-EURASIP_Proceedings-B31B1B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF"/>
