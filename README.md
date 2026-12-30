@@ -62,8 +62,8 @@
 
 <br/>
 
-<!-- FEATURED PROJECTS -->
-## Featured Projects
+<!-- PROJECTS -->
+## Projects
 
 <table>
   <tr>
